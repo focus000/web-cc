@@ -1,5 +1,7 @@
 # Web-CC
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Web-based GUI for Claude Code — interact with Claude Agent SDK through a browser instead of the terminal.
 
 Web-CC wraps `@anthropic-ai/claude-agent-sdk` behind a Fastify WebSocket server and renders structured tool-use events, streaming text, and conversation history in a React frontend. It ships as a Turborepo monorepo with three packages: **shared** (protocol types), **server** (Fastify + SDK), and **client** (React + Vite).
@@ -152,4 +154,4 @@ Wrong token → WebSocket closed with code **4001**, no auto-reconnect.
 
 ## License
 
-MIT
+MITNC-1.0 (`LICENSE`)
